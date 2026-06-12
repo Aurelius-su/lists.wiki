@@ -1,1 +1,12 @@
-Welcome to the lists wiki!
+# Инструкция
+
+Безусловный VPN:
+
+- [Amnezia VPN](Amnezia-VPN) (протокол WireGuard с обфусуацией)
+- [Outline](Outline.md) (протокол ShadowSocks)
+
+Split tunneling (умная маршрутизация):
+
+- [sing-box](sing-box)
+- [sing-box-Mobile](sing‐box-Mobile)
+- [sing-box-Windows](sing‐box-Windows)
