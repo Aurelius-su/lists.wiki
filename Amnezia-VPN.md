@@ -1,29 +1,26 @@
 # Amnezia VPN
 
+Если программа обновилась на версию выше 4.8.21.0, VPN перестаёт работать. Необходимо удалить новую версию, по ссылкам ниже скачать версию 4.8.21.0 и установить именно её.
+
 Скачайте приложение:
 
-## Android, iOS
+## Android
 
-<div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
-  <a href="https://play.google.com/store/apps/details?id=org.amnezia.vpn&hl=ru">
-    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="50">
-  </a>
-  <a href="https://apps.apple.com/us/app/amneziavpn/id1600529900">
-    <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="34">
-  </a>
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Download-green?logo=github&style=for-the-badge)](https://github.com/amnezia-vpn/amnezia-client/releases/download/4.8.21.0/AmneziaVPN_4.8.21.0_android9+_armeabi-v7a.apk)
 
-## Android, macOS, Linux, Windows
+## macOS
 
-<div>
-  <a href="https://github.com/amnezia-vpn/amnezia-client">
-    <img src="https://img.shields.io/badge/GitHub-Download-green?logo=github&style=for-the-badge" alt="Download on the App Store" height="34">
-  </a>
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Download-green?logo=github&style=for-the-badge)](https://github.com/amnezia-vpn/amnezia-client/releases/download/4.8.21.0/AmneziaVPN_4.8.21.0_macos.pkg)
 
-Идите оп ссылке <span style="color: lime;">latest</span>
+## Linux
 
-## Установка
+[![GitHub](https://img.shields.io/badge/GitHub-Download-green?logo=github&style=for-the-badge)](https://github.com/amnezia-vpn/amnezia-client/releases/download/4.8.21.0/AmneziaVPN_4.8.21.0_linux_x64.tar)
+
+## Windows
+
+[![GitHub](https://img.shields.io/badge/GitHub-Download-green?logo=github&style=for-the-badge)](https://github.com/amnezia-vpn/amnezia-client/releases/download/4.8.21.0/AmneziaVPN_4.8.21.0_windows_x64.exe)
+
+## Настройка подключения к серверу
 
 1. Из письма копируете конфигурацию Amnezia VPN
 1. Устанавливаете Amnezia VPN и запускаете его
