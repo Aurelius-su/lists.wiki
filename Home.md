@@ -7,6 +7,7 @@
 
 Split tunneling (умная маршрутизация):
 
+- [LxBox](lxbox)
 - [sing-box](sing-box)
 - [sing-box-Mobile](sing‐box-Mobile)
 - [sing-box-Windows](sing‐box-Windows)
