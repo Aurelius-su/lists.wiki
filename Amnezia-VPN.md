@@ -25,24 +25,24 @@
 1. Из письма копируете конфигурацию Amnezia VPN
 1. Устанавливаете Amnezia VPN и запускаете его
 
-  <img src="images/AmneziaVPN1.jpg" style="width: 50%;" alt="AmneziaVPN1">
+   ![AmneziaVPN1](images/AmneziaVPN1.jpg)
 
 1. "Приступим"
 
-  <img src="images/AmneziaVPN2.jpg" style="width: 50%;" alt="AmneziaVPN2">
+   ![AmneziaVPN2](images/AmneziaVPN2.jpg)
 
 1. Когда ключ уже в буфере обмена (скопирован из письма), жмём кнопку "Вставить", затем "Продолжить"
 
-  <img src="images/AmneziaVPN3.jpg" style="width: 50%;" alt="AmneziaVPN3">
+   ![AmneziaVPN3](images/AmneziaVPN3.jpg)
 
 1. "Подключиться"
 
-  <img src="images/AmneziaVPN4.jpg" style="width: 50%;" alt="AmneziaVPN4">
+   ![AmneziaVPN4](images/AmneziaVPN4.jpg)
 
 1. Запрос на подключение - "OK"
 
-  <img src="images/AmneziaVPN5.jpg" style="width: 50%;" alt="AmneziaVPN5">
+   ![AmneziaVPN5](images/AmneziaVPN5.jpg)
 
 1. "Подключиться"
 
-  <img src="images/AmneziaVPN6.jpg" style="width: 50%;" alt="AmneziaVPN6">
+   ![AmneziaVPN6](images/AmneziaVPN6.jpg)
