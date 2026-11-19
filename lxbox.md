@@ -4,9 +4,19 @@
 
 Клиент LxBox предоставляет возможность использования дополнительных VPN серверов. Однако основная его задача - доступ к ресурсам через сервер VPN-Generator.
 
-## Установка
+## Установка с подпиской на VPN Generator
 
-1. Сохраните вложения lxbox-backup-full.json и lxbox-backup-smart.json на телефон.
+1. Сохраните вложения письма lxbox-backup-full.json и lxbox-backup-smart.json на телефон. Стандарно - это папка Загрузи/Download
+
+## Установка без подписки на VPN Generator
+
+Если у вас нет письма с персональной подпиской, берите файлы с публичными подписками
+
+- [lxbox-free-smart.json](https://gist.githubusercontent.com/Aurelius-su/ea4ffaafecd0fd0944f067230b9af7ab/raw/5a89eb173938233173aa0a209eefced2454cc7aa/lxbox-free-smart.json)
+
+- <a href="https://gist.githubusercontent.com/Aurelius-su/ea4ffaafecd0fd0944f067230b9af7ab/raw/5a89eb173938233173aa0a209eefced2454cc7aa/lxbox-free-smart.json" download="lxbox-backup-smart.json">📥 Скачать lxbox-backup-smart.json</a>
+
+## Установка - общая часть
 
 1. Скачайте приложение LxBox-vX.XX.XX-universal.apk:
 
